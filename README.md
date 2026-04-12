@@ -4,7 +4,7 @@ May 2017
 
 ## Commands Covered
 
-## Alias
+## Aliasmarzoga00
 
 ## Useful Tools
 [Git Visualization Tool](http://git-school.github.io/visualizing-git/)
